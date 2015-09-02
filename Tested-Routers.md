@@ -1,4 +1,4 @@
-Known Affected Routers
+### Known Affected Routers
 
 ActionTec MI-424WR
 
@@ -39,7 +39,7 @@ PFSense v1.2.3
 Thomson ST585v6
 
 
-Known Unaffected Routers
+### Known Unaffected Routers
 
 Belkin F5D7230-4 6.000
 
